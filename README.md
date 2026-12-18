@@ -2,7 +2,7 @@
 
 Clean, self-contained programs, verified b-files, and explicit certificate files for my extensions to the [On-Line Encyclopedia of Integer Sequences (OEIS)](https://oeis.org/).
 
-- **Sequences covered:** 43 (39 published, 2 proposed, 2 ready)
+- **Sequences covered:** 43 (40 published, 1 proposed, 2 ready)
 - **New verified terms:** +4,928
 - **Verification standard:** Every extension is cross-checked by independent methods (dual solvers, exhaustive small-`n` verification, published OEIS prefixes, and complement identities where applicable).
 
@@ -36,7 +36,7 @@ g++ -O3 -fopenmp A382427/constant_blocks_a382427_a382301.cpp -o /tmp/a382427
 | [A213062](https://oeis.org/A213062) | Published | 1..24 | 1..40 (+16) | 2 | [`b213062.txt`](A213062/b213062.txt), [`a213062.txt`](A213062/a213062.txt), [`min_unit_sum_1.cpp`](A213062/min_unit_sum_1.cpp) |
 | [A227847](https://oeis.org/A227847) | Published | 1..16 | 1..19 (+3) | 6 | [`b227847.txt`](A227847/b227847.txt), [`scess_pair_a227847.cpp`](A227847/scess_pair_a227847.cpp) |
 | [A237586](https://oeis.org/A237586) | Published | 1..7 | 1..50 (+43) | 9 | [`b237586.txt`](A237586/b237586.txt), [`a237586_1.txt`](A237586/a237586_1.txt), [`coprime_grid_a237586.cpp`](A237586/coprime_grid_a237586.cpp) |
-| [A293627](https://oeis.org/A293627) | Proposed | 1..22 | 1..65 (+43) | 7 | [`b293627.txt`](A293627/b293627.txt), [`knapsack_fact_a293627.cpp`](A293627/knapsack_fact_a293627.cpp) |
+| [A293627](https://oeis.org/A293627) | Published | 1..22 | 1..65 (+43) | 7 | [`b293627.txt`](A293627/b293627.txt), [`knapsack_fact_a293627.cpp`](A293627/knapsack_fact_a293627.cpp) |
 | [A294150](https://oeis.org/A294150) | Published | 1..22 | 1..88 (+66) | 9 | [`b294150.txt`](A294150/b294150.txt), [`knapsack_both_a294150.cpp`](A294150/knapsack_both_a294150.cpp) |
 | [A318403](https://oeis.org/A318403) | Published | 0..12 | 0..55 (+43) | 11 | [`b318403.txt`](A318403/b318403.txt), [`connected_clutters_a318403.cpp`](A318403/connected_clutters_a318403.cpp) |
 | [A318915](https://oeis.org/A318915) | Published | 0..30 | 0..70 (+40) | 10 | [`b318915.txt`](A318915/b318915.txt), [`joining_partitions_a318915.cpp`](A318915/joining_partitions_a318915.cpp) |
