@@ -2,7 +2,7 @@
 
 Clean, self-contained programs, verified b-files, and explicit certificate files for my extensions to the [On-Line Encyclopedia of Integer Sequences (OEIS)](https://oeis.org/).
 
-- **Sequences covered:** 43 (38 published, 3 proposed, 2 ready)
+- **Sequences covered:** 43 (39 published, 2 proposed, 2 ready)
 - **New verified terms:** +4,928
 - **Verification standard:** Every extension is cross-checked by independent methods (dual solvers, exhaustive small-`n` verification, published OEIS prefixes, and complement identities where applicable).
 
@@ -46,7 +46,7 @@ g++ -O3 -fopenmp A382427/constant_blocks_a382427_a382301.cpp -o /tmp/a382427
 | [A320423](https://oeis.org/A320423) | Published | 0..30 | 0..47 (+17) | 9 | [`b320423.txt`](A320423/b320423.txt), [`coprime_partitions_a320423.cpp`](A320423/coprime_partitions_a320423.cpp) |
 | [A321419](https://oeis.org/A321419) | Published | 0..15 | 0..160 (+145) | 8 | [`b321419.txt`](A321419/b321419.txt), [`cyclotomic_zero_a321419.py`](A321419/cyclotomic_zero_a321419.py) |
 | [A322367](https://oeis.org/A322367) | Published | 0..30 | 0..180 (+150) | 12 | [`b322367.txt`](A322367/b322367.txt), [`disconnected_partitions_a322367.cpp`](A322367/disconnected_partitions_a322367.cpp), [`A322367.gp`](A322367/A322367.gp) |
-| [A322387](https://oeis.org/A322387) | Proposed | 1..42 | 1..160 (+118) | 12 | [`b322387.txt`](A322387/b322387.txt), [`twovconn_partitions_a322387.cpp`](A322387/twovconn_partitions_a322387.cpp), [`A322387.gp`](A322387/A322387.gp) |
+| [A322387](https://oeis.org/A322387) | Published | 1..42 | 1..160 (+118) | 12 | [`b322387.txt`](A322387/b322387.txt), [`twovconn_partitions_a322387.cpp`](A322387/twovconn_partitions_a322387.cpp), [`A322387.gp`](A322387/A322387.gp) |
 | [A325620](https://oeis.org/A325620) | Published | 1..60 | 1..1000 (+940) | 8 | [`b325620.txt`](A325620/b325620.txt), [`factorial_int_a325620.py`](A325620/factorial_int_a325620.py) |
 | [A326033](https://oeis.org/A326033) | Published | 1..60 | 1..160 (+100) | 10 | [`b326033.txt`](A326033/b326033.txt), [`maximal_knapsack_a326033.cpp`](A326033/maximal_knapsack_a326033.cpp) |
 | [A329632](https://oeis.org/A329632) | Published | 0..40 | 0..200 (+160) | 11 | [`b329632.txt`](A329632/b329632.txt), [`connected_indivisible_a329632.cpp`](A329632/connected_indivisible_a329632.cpp) |
