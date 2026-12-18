@@ -1,0 +1,14 @@
+# Compiled binaries
+*.out
+*.exe
+*.o
+*.so
+a.out
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS / editor files
+.DS_Store
+*.swp
