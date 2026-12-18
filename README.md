@@ -2,7 +2,7 @@
 
 Clean, self-contained programs, verified b-files, and explicit certificate files for my extensions to the [On-Line Encyclopedia of Integer Sequences (OEIS)](https://oeis.org/).
 
-- **Sequences covered:** 43 (40 published, 1 proposed, 2 ready)
+- **Sequences covered:** 43 (42 published, 1 proposed, 0 ready)
 - **New verified terms:** +4,928
 - **Verification standard:** Every extension is cross-checked by independent methods (dual solvers, exhaustive small-`n` verification, published OEIS prefixes, and complement identities where applicable).
 
@@ -61,8 +61,8 @@ g++ -O3 -fopenmp A382427/constant_blocks_a382427_a382301.cpp -o /tmp/a382427
 | [A379527](https://oeis.org/A379527) | Published | 1..16 | 1..34 (+18) | 3 | [`b379527.txt`](A379527/b379527.txt), [`compositions_solver.cpp`](A379527/compositions_solver.cpp) |
 | [A379528](https://oeis.org/A379528) | Published | 1..13 | 1..24 (+11) | 5 | [`b379528.txt`](A379528/b379528.txt), [`egf_padic_compositions.cpp`](A379528/egf_padic_compositions.cpp) |
 | [A379562](https://oeis.org/A379562) | Published | 1..5 | 1..13 (+8) | 3 | [`b379562.txt`](A379562/b379562.txt), [`compositions_solver.cpp`](A379562/compositions_solver.cpp) |
-| [A382301](https://oeis.org/A382301) | Ready | 0..25 | 0..85 (+60) | 12 | [`b382301.txt`](A382301/b382301.txt), [`constant_blocks_a382427_a382301.cpp`](A382301/constant_blocks_a382427_a382301.cpp), [`A382301.gp`](A382301/A382301.gp) |
-| [A382427](https://oeis.org/A382427) | Ready | 0..25 | 0..85 (+60) | 12 | [`b382427.txt`](A382427/b382427.txt), [`constant_blocks_a382427_a382301.cpp`](A382427/constant_blocks_a382427_a382301.cpp), [`A382427.gp`](A382427/A382427.gp) |
+| [A382301](https://oeis.org/A382301) | Published | 0..25 | 0..85 (+60) | 12 | [`b382301.txt`](A382301/b382301.txt), [`constant_blocks_a382427_a382301.cpp`](A382301/constant_blocks_a382427_a382301.cpp), [`A382301.gp`](A382301/A382301.gp) |
+| [A382427](https://oeis.org/A382427) | Published | 0..25 | 0..85 (+60) | 12 | [`b382427.txt`](A382427/b382427.txt), [`constant_blocks_a382427_a382301.cpp`](A382427/constant_blocks_a382427_a382301.cpp), [`A382427.gp`](A382427/A382427.gp) |
 | [A386820](https://oeis.org/A386820) | Published | 1..79 | 1..180 (+101) | 4 | [`b386820.txt`](A386820/b386820.txt), [`a386820.txt`](A386820/a386820.txt), [`erdos_319_a386820.cpp`](A386820/erdos_319_a386820.cpp) |
 | [A389572](https://oeis.org/A389572) | Published | 1..24 | 1..62 (+38) | 8 | [`b389572.txt`](A389572/b389572.txt), [`a389572.txt`](A389572/a389572.txt), [`coprime_sq_a389572.cpp`](A389572/coprime_sq_a389572.cpp) |
 | [A390393](https://oeis.org/A390393) | Published | 1..59 | 1..75 (+16) | 4 | [`b390393.txt`](A390393/b390393.txt), [`a390393.txt`](A390393/a390393.txt), [`erdos_300_a390393.cpp`](A390393/erdos_300_a390393.cpp) |
