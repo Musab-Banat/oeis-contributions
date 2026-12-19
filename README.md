@@ -2,8 +2,8 @@
 
 Clean, self-contained programs, verified b-files, and explicit certificate files for my extensions to the [On-Line Encyclopedia of Integer Sequences (OEIS)](https://oeis.org/).
 
-- **Sequences covered:** 43 (42 published, 1 proposed, 0 ready)
-- **New verified terms:** +4,928
+- **Sequences covered:** 47 (42 published, 1 proposed, 4 ready)
+- **New verified terms:** +5,423
 - **Verification standard:** Every extension is cross-checked by independent methods (dual solvers, exhaustive small-`n` verification, published OEIS prefixes, and complement identities where applicable).
 
 ## Directory Layout
@@ -20,6 +20,9 @@ Most C++ solvers compile directly with `g++ -O3` (add `-fopenmp` if the file use
 ```bash
 g++ -O3 A322367/disconnected_partitions_a322367.cpp -o /tmp/a322367
 g++ -O3 -fopenmp A382427/constant_blocks_a382427_a382301.cpp -o /tmp/a382427
+g++ -O3 A322390/vconn1_partitions_a322390.cpp -o /tmp/a322390
+g++ -O3 A322335/twoedge_and_econn1_a322335_a322391.cpp -o /tmp/a322335
+g++ -O3 A384392/max_refined_a384392.cpp -o /tmp/a384392
 ```
 
 ## Index of Sequences
@@ -45,8 +48,11 @@ g++ -O3 -fopenmp A382427/constant_blocks_a382427_a382301.cpp -o /tmp/a382427
 | [A320054](https://oeis.org/A320054) | Published | 0..12 | 0..70 (+58) | 10 | [`b320054.txt`](A320054/b320054.txt), [`spanning_prodsum_a320054.cpp`](A320054/spanning_prodsum_a320054.cpp) |
 | [A320423](https://oeis.org/A320423) | Published | 0..30 | 0..47 (+17) | 9 | [`b320423.txt`](A320423/b320423.txt), [`coprime_partitions_a320423.cpp`](A320423/coprime_partitions_a320423.cpp) |
 | [A321419](https://oeis.org/A321419) | Published | 0..15 | 0..160 (+145) | 8 | [`b321419.txt`](A321419/b321419.txt), [`cyclotomic_zero_a321419.py`](A321419/cyclotomic_zero_a321419.py) |
+| [A322335](https://oeis.org/A322335) | Ready | 1..45 | 1..140 (+95) | 13 | [`b322335.txt`](A322335/b322335.txt), [`twoedge_and_econn1_a322335_a322391.cpp`](A322335/twoedge_and_econn1_a322335_a322391.cpp), [`A322335.gp`](A322335/A322335.gp) |
 | [A322367](https://oeis.org/A322367) | Published | 0..30 | 0..180 (+150) | 12 | [`b322367.txt`](A322367/b322367.txt), [`disconnected_partitions_a322367.cpp`](A322367/disconnected_partitions_a322367.cpp), [`A322367.gp`](A322367/A322367.gp) |
 | [A322387](https://oeis.org/A322387) | Published | 1..42 | 1..160 (+118) | 12 | [`b322387.txt`](A322387/b322387.txt), [`twovconn_partitions_a322387.cpp`](A322387/twovconn_partitions_a322387.cpp), [`A322387.gp`](A322387/A322387.gp) |
+| [A322390](https://oeis.org/A322390) | Ready | 1..40 | 1..160 (+120) | 13 | [`b322390.txt`](A322390/b322390.txt), [`vconn1_partitions_a322390.cpp`](A322390/vconn1_partitions_a322390.cpp), [`A322390.gp`](A322390/A322390.gp) |
+| [A322391](https://oeis.org/A322391) | Ready | 1..30 | 1..140 (+110) | 13 | [`b322391.txt`](A322391/b322391.txt), [`twoedge_and_econn1_a322335_a322391.cpp`](A322391/twoedge_and_econn1_a322335_a322391.cpp), [`A322391.gp`](A322391/A322391.gp) |
 | [A325620](https://oeis.org/A325620) | Published | 1..60 | 1..1000 (+940) | 8 | [`b325620.txt`](A325620/b325620.txt), [`factorial_int_a325620.py`](A325620/factorial_int_a325620.py) |
 | [A326033](https://oeis.org/A326033) | Published | 1..60 | 1..160 (+100) | 10 | [`b326033.txt`](A326033/b326033.txt), [`maximal_knapsack_a326033.cpp`](A326033/maximal_knapsack_a326033.cpp) |
 | [A329632](https://oeis.org/A329632) | Published | 0..40 | 0..200 (+160) | 11 | [`b329632.txt`](A329632/b329632.txt), [`connected_indivisible_a329632.cpp`](A329632/connected_indivisible_a329632.cpp) |
@@ -63,6 +69,7 @@ g++ -O3 -fopenmp A382427/constant_blocks_a382427_a382301.cpp -o /tmp/a382427
 | [A379562](https://oeis.org/A379562) | Published | 1..5 | 1..13 (+8) | 3 | [`b379562.txt`](A379562/b379562.txt), [`compositions_solver.cpp`](A379562/compositions_solver.cpp) |
 | [A382301](https://oeis.org/A382301) | Published | 0..25 | 0..85 (+60) | 12 | [`b382301.txt`](A382301/b382301.txt), [`constant_blocks_a382427_a382301.cpp`](A382301/constant_blocks_a382427_a382301.cpp), [`A382301.gp`](A382301/A382301.gp) |
 | [A382427](https://oeis.org/A382427) | Published | 0..25 | 0..85 (+60) | 12 | [`b382427.txt`](A382427/b382427.txt), [`constant_blocks_a382427_a382301.cpp`](A382427/constant_blocks_a382427_a382301.cpp), [`A382427.gp`](A382427/A382427.gp) |
+| [A384392](https://oeis.org/A384392) | Ready | 0..30 | 0..200 (+170) | 13 | [`b384392.txt`](A384392/b384392.txt), [`max_refined_a384392.cpp`](A384392/max_refined_a384392.cpp), [`A384392.gp`](A384392/A384392.gp) |
 | [A386820](https://oeis.org/A386820) | Published | 1..79 | 1..180 (+101) | 4 | [`b386820.txt`](A386820/b386820.txt), [`a386820.txt`](A386820/a386820.txt), [`erdos_319_a386820.cpp`](A386820/erdos_319_a386820.cpp) |
 | [A389572](https://oeis.org/A389572) | Published | 1..24 | 1..62 (+38) | 8 | [`b389572.txt`](A389572/b389572.txt), [`a389572.txt`](A389572/a389572.txt), [`coprime_sq_a389572.cpp`](A389572/coprime_sq_a389572.cpp) |
 | [A390393](https://oeis.org/A390393) | Published | 1..59 | 1..75 (+16) | 4 | [`b390393.txt`](A390393/b390393.txt), [`a390393.txt`](A390393/a390393.txt), [`erdos_300_a390393.cpp`](A390393/erdos_300_a390393.cpp) |
