@@ -2,7 +2,7 @@
 
 Clean, self-contained programs, verified b-files, and explicit certificate files for my extensions to the [On-Line Encyclopedia of Integer Sequences (OEIS)](https://oeis.org/).
 
-- **Sequences covered:** 47 (42 published, 1 proposed, 4 ready)
+- **Sequences covered:** 47 (43 published, 1 proposed, 3 ready)
 - **New verified terms:** +5,423
 - **Verification standard:** Every extension is cross-checked by independent methods (dual solvers, exhaustive small-`n` verification, published OEIS prefixes, and complement identities where applicable).
 
@@ -51,7 +51,7 @@ g++ -O3 A384392/max_refined_a384392.cpp -o /tmp/a384392
 | [A322335](https://oeis.org/A322335) | Ready | 1..45 | 1..140 (+95) | 13 | [`b322335.txt`](A322335/b322335.txt), [`twoedge_and_econn1_a322335_a322391.cpp`](A322335/twoedge_and_econn1_a322335_a322391.cpp), [`A322335.gp`](A322335/A322335.gp) |
 | [A322367](https://oeis.org/A322367) | Published | 0..30 | 0..180 (+150) | 12 | [`b322367.txt`](A322367/b322367.txt), [`disconnected_partitions_a322367.cpp`](A322367/disconnected_partitions_a322367.cpp), [`A322367.gp`](A322367/A322367.gp) |
 | [A322387](https://oeis.org/A322387) | Published | 1..42 | 1..160 (+118) | 12 | [`b322387.txt`](A322387/b322387.txt), [`twovconn_partitions_a322387.cpp`](A322387/twovconn_partitions_a322387.cpp), [`A322387.gp`](A322387/A322387.gp) |
-| [A322390](https://oeis.org/A322390) | Ready | 1..40 | 1..160 (+120) | 13 | [`b322390.txt`](A322390/b322390.txt), [`vconn1_partitions_a322390.cpp`](A322390/vconn1_partitions_a322390.cpp), [`A322390.gp`](A322390/A322390.gp) |
+| [A322390](https://oeis.org/A322390) | Published | 1..40 | 1..160 (+120) | 13 | [`b322390.txt`](A322390/b322390.txt), [`vconn1_partitions_a322390.cpp`](A322390/vconn1_partitions_a322390.cpp), [`A322390.gp`](A322390/A322390.gp) |
 | [A322391](https://oeis.org/A322391) | Ready | 1..30 | 1..140 (+110) | 13 | [`b322391.txt`](A322391/b322391.txt), [`twoedge_and_econn1_a322335_a322391.cpp`](A322391/twoedge_and_econn1_a322335_a322391.cpp), [`A322391.gp`](A322391/A322391.gp) |
 | [A325620](https://oeis.org/A325620) | Published | 1..60 | 1..1000 (+940) | 8 | [`b325620.txt`](A325620/b325620.txt), [`factorial_int_a325620.py`](A325620/factorial_int_a325620.py) |
 | [A326033](https://oeis.org/A326033) | Published | 1..60 | 1..160 (+100) | 10 | [`b326033.txt`](A326033/b326033.txt), [`maximal_knapsack_a326033.cpp`](A326033/maximal_knapsack_a326033.cpp) |
