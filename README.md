@@ -82,3 +82,10 @@ g++ -O3 A384317/disjoint_strict_a384317_a383710.cpp -o /tmp/a384317
 | [A391592](https://oeis.org/A391592) | Published | 1..54 | 1..74 (+20) | 5 | [`b391592.txt`](A391592/b391592.txt), [`a391592.txt`](A391592/a391592.txt), [`erdos_321_a391592.cpp`](A391592/erdos_321_a391592.cpp) |
 | [A392387](https://oeis.org/A392387) | Published | 2..34 | 2..90 (+56) | 9 | [`b392387.txt`](A392387/b392387.txt), [`heisenberg_nullspace_a392387.cpp`](A392387/heisenberg_nullspace_a392387.cpp) |
 | [A402159](https://oeis.org/A402159) | Published | 3..29 | 3..37 (+8) | 3 | [`b402159.txt`](A402159/b402159.txt), [`erdos_284_a402159.py`](A402159/erdos_284_a402159.py) |
+
+---
+
+## Authorship & AI Assistance Disclosure
+
+- **Author:** Mus'ab Banat (Independent Researcher, ORCID: [0000-0001-9132-3849](https://orcid.org/0000-0001-9132-3849)).
+- **AI Assistance Disclosure:** This repository and its accompanying documentation were developed by the sole human author with documented assistance from AI coding and mathematical-research assistants (*Google Antigravity* and *Google Gemini*) for code/script drafting, Lean 4 proof-tactic exploration, verification automation, and manuscript preparation. All mathematical claims, scope boundaries, limitations, and formal kernel audits are explicitly separated and independently reviewed.
